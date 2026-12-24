@@ -14,11 +14,7 @@ Quero trabalhar com desenvolvimento backend e tenho interesse em aplicações co
 
 ### 🛠️ Tecnologias e Ferramentas
 
-[![Tecnologias](https://skillicons.dev/icons?i=c,py,js,arduino,git,github)](https://skillicons.dev)
-
-**Estudando agora:**
-
-[![Estudando](https://skillicons.dev/icons?i=html,css,bootstrap,sqlite)](https://skillicons.dev)
+[![Tecnologias](https://skillicons.dev/icons?i=c,arduino,git,github)](https://skillicons.dev)
 
 ---
 
