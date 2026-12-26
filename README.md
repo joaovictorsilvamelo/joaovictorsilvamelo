@@ -1,8 +1,7 @@
 # Olá, eu sou o João Victor! 👋
 
 Estudante de Sistemas de Informação na **ESAMC**, em Uberlândia, MG 🇧🇷  
-Técnico em Internet das Coisas pelo **IFTM** e professor de informática e programação em C.  
-Quero trabalhar com desenvolvimento backend e tenho interesse em aplicações com IA.
+Técnico em Internet das Coisas pelo **IFTM** e professor de informática e programação em C na CNI.
 
 ---
 
